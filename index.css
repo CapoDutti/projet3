@@ -1,0 +1,66 @@
+h1 {
+    color: yellow;
+}
+
+body, html {
+	height: 100%;
+	margin: 0;
+	padding: 0;
+}
+h1 {
+    text-align: center;
+    font-size: 45px;
+    letter-spacing: 0.275em;
+    font-weight: 800;
+    font-style: italic;
+    color: yellow;
+}
+header{
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+}
+video{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    filter: brightness(70%);
+}
+.content-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn.btn-primary {
+    margin-top: 20px;
+    background-color: #0d6efd;
+    border: none;
+    padding: 10px 20px;
+    font-size: 20px;
+}
+#preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* make sure it sits above everything until the page is fully loaded */
+    z-index: 1;
+    transition: opacity 0.3s linear;
+}
+
+/* when we hide the preloader we fade it out */
+#preloader.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
